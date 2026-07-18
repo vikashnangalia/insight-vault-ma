@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 4%;
+    --foreground: 40 20% 92%;
+
+    --card: 220 15% 8%;
+    --card-foreground: 40 20% 92%;
+
+    --popover: 220 15% 10%;
+    --popover-foreground: 40 20% 92%;
+
+    --primary: 42 78% 55%;
+    --primary-foreground: 220 20% 4%;
+
+    --secondary: 220 12% 14%;
+    --secondary-foreground: 0 0% 88%;
+
+    --muted: 220 12% 12%;
+    --muted-foreground: 220 14% 83%;
+
+    --accent: 42 78% 55%;
+    --accent-foreground: 220 20% 4%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 12% 16%;
+    --input: 220 12% 16%;
+    --ring: 42 78% 55%;
+
+    --radius: 0.75rem;
+
+    --gold: 42 78% 55%;
+    --gold-dim: 42 50% 35%;
+    --gold-glow: 42 78% 65%;
+    --surface-hover: 220 15% 12%;
+    --excerpt: 0 0% 88%;
+
+    --font-heading: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+@layer utilities {
+  .gold-gradient {
+    background: linear-gradient(135deg, hsl(42 78% 55%), hsl(42 78% 65%));
+  }
+  .gold-text {
+    background: linear-gradient(135deg, hsl(42 78% 55%), hsl(42 78% 70%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .card-glow:hover {
+    box-shadow: 0 0 30px -10px hsl(42 78% 55% / 0.15);
+  }
+}
